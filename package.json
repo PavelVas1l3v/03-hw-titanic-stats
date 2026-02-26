@@ -1,0 +1,14 @@
+{
+  "name": "03-hw-titanic-stats",
+  "version": "1.0.0",
+  "description": "Homework 3",
+  "main": "index.js",
+  "scripts": {
+    "test": "",
+    "run_stats":"node index.js"
+  },
+  "keywords": [],
+  "author": "Pavel Vasilev",
+  "license": "ISC",
+  "type": "module"
+}
